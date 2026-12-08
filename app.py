@@ -14,7 +14,7 @@ st.set_page_config(
 )
 
 DATA_PATH = os.path.join("data", "High_Quality_IF_THEN_Rules.xlsx")
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 
 # ---------------------------------------------------------
