@@ -95,8 +95,8 @@ client = get_gemini_client()
 if client is None:
     st.warning(
         "**GEMINI_API_KEY is missing.**\n\n"
-        "- **On Streamlit Cloud:** Go to *App Settings → Secrets* and add `GEMINI_API_KEY = "your_key"`.\n"
-        "- **Locally:** Add `GEMINI_API_KEY = "your_key"` inside `.streamlit/secrets.toml`."
+        "- **On Streamlit Cloud:** Go to *App Settings → Secrets* and add `GEMINI_API_KEY = 'your_key'`.\n"
+        "- **Locally:** Add `GEMINI_API_KEY = 'your_key'` inside `.streamlit/secrets.toml`."
     )
     st.stop()
 
